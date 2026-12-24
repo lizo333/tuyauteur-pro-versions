@@ -1,23 +1,27 @@
 {
-  "code": 27,
-  "version": "0.5.22",
-  "apk": "TuyauteurPro-essai-0.5.22.apk",
-  "sha256": "092a2340a423b8cf8357b1e5dee7e29cd8c1f1b8ee641c41f2be42de654b1eda",
-  "octets": 15503383,
+  "code": 28,
+  "version": "0.5.23",
+  "apk": "TuyauteurPro-essai-0.5.23.apk",
+  "sha256": "c3e7568be0d4116dd0bfc126d82d9cce585a7f6ec087c369ce2b6106c822033c",
+  "octets": 15512687,
   "nouveautes": {
     "fr": [
-      "Tuyauterie : bouton « Dicter », pour décrire la ligne pièce par pièce et la tracer d'un coup",
-      "Croquis : touche un coin de profilés pour choisir 45 ou d'équerre; liste de coupe",
-      "Paramètres : connexion Google pour synchroniser (en attente d'activation)",
-      "Le thème automatique suit l'appareil aussi avec tes couleurs",
-      "Un deuxième export du même nom ne remplace plus le premier"
+      "Ligne en boucle (manifold) : un bout se soude à un point de la ligne",
+      "Té posé au centre d'un tube ou à une mesure d'un bout; té réduit de chaque côté",
+      "Équipement soudé, ferrulé ou à brides, avec ses ferrules dessinées",
+      "Mise en plan : vues de face, de côté, de dessus et isométrique, au choix",
+      "Croquis : plaque ou fer plat, plaque pliée, trous en rangée ou en grille",
+      "Croquis : feuille avec une bulle par pièce et la liste de coupe à côté",
+      "Bouton « Partager le PDF »"
     ],
     "en": [
-      "Piping: Dictate button, to describe the line piece by piece and draw it at once",
-      "Sketch: tap a corner of profiles to choose 45 or square; cut list",
-      "Settings: Google sign-in for sync (waiting for activation)",
-      "Automatic theme follows the device with your own colours too",
-      "A second export with the same name no longer replaces the first"
+      "Looped line (manifold): an end welds to a point of the line",
+      "Tee placed at the middle of a tube or at a distance from an end; tee reduced on both sides",
+      "Equipment welded, ferruled or flanged, with its ferrules drawn",
+      "Drawing sheets: front, side, top and isometric views, your choice",
+      "Sketch: plate or flat bar, bent plate, holes in a row or a grid",
+      "Sketch: sheet with a balloon on each part and the cut list beside it",
+      "“Share the PDF” button"
     ]
   }
 }
