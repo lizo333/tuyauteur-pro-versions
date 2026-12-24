@@ -1,19 +1,15 @@
 {
-  "code": 12,
-  "version": "0.5.7",
-  "apk": "TuyauteurPro-essai-0.5.7.apk",
-  "sha256": "e226d56dd518aa0e0c94111a644c1c854c5be7b4919987be9932792b53036a1d",
-  "octets": 14404939,
+  "code": 13,
+  "version": "0.5.8",
+  "apk": "TuyauteurPro-essai-0.5.8.apk",
+  "sha256": "4c8c97eea121a6b69a94af5f4066311dcf82e346fe7f63fa751a9a1345714dd6",
+  "octets": 14404951,
   "nouveautes": {
     "fr": [
-      "Calculatrice : nouveau modèle D. Les gros chiffres, puis la colonne de fractions prêtes, puis les petits claviers décalés avec la ligne en angle.",
-      "Les modèles A, B et C se choisissent dans Paramètres, sous « Modèle de calculatrice ».",
-      "Tes couleurs restent un choix à part."
+      "Calculatrice : une seule ligne par fraction. Les touches de fractions s'écrivent maintenant 3/16, comme la touche du bas de la colonne."
     ],
     "en": [
-      "Calculator: new layout D. Large digits, then the column of ready-made fractions, then the offset small keypads with the slanted line.",
-      "Layouts A, B and C can be chosen in Settings, under “Calculator layout”.",
-      "Your colours remain a separate choice."
+      "Calculator: a single line per fraction. Fraction keys now read 3/16, like the key at the bottom of the column."
     ]
   }
 }
