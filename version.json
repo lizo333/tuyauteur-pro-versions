@@ -1,23 +1,23 @@
 {
-  "code": 26,
-  "version": "0.5.21",
-  "apk": "TuyauteurPro-essai-0.5.21.apk",
-  "sha256": "ec028466a851d3ba618a8ebf7b82158b9a3220f854bbdaa11610402ef5089998",
-  "octets": 14905211,
+  "code": 27,
+  "version": "0.5.22",
+  "apk": "TuyauteurPro-essai-0.5.22.apk",
+  "sha256": "092a2340a423b8cf8357b1e5dee7e29cd8c1f1b8ee641c41f2be42de654b1eda",
+  "octets": 15503383,
   "nouveautes": {
     "fr": [
-      "Équipement : les mesures de la ligne s'arrêtent à ses deux faces, et sa longueur a sa propre cote",
-      "Croquis à l'échelle : tout ce qui est relié suit; bouton pour mettre le dessin aux mesures écrites",
-      "Croquis : « Annuler » ne défait plus la rotation de la vue",
-      "Android : un export s'enregistre sur l'appareil ou se partage, au choix",
-      "Le mode sombre marche aussi avec des couleurs personnalisées"
+      "Tuyauterie : bouton « Dicter », pour décrire la ligne pièce par pièce et la tracer d'un coup",
+      "Croquis : touche un coin de profilés pour choisir 45 ou d'équerre; liste de coupe",
+      "Paramètres : connexion Google pour synchroniser (en attente d'activation)",
+      "Le thème automatique suit l'appareil aussi avec tes couleurs",
+      "Un deuxième export du même nom ne remplace plus le premier"
     ],
     "en": [
-      "Equipment: line measurements stop at its two faces, and its length has its own dimension",
-      "Sketch to scale: everything attached follows; one button sets the drawing to the written measurements",
-      "Sketch: Undo no longer undoes the view rotation",
-      "Android: an export is saved on the device or shared, your choice",
-      "Dark mode also works with custom colours"
+      "Piping: Dictate button, to describe the line piece by piece and draw it at once",
+      "Sketch: tap a corner of profiles to choose 45 or square; cut list",
+      "Settings: Google sign-in for sync (waiting for activation)",
+      "Automatic theme follows the device with your own colours too",
+      "A second export with the same name no longer replaces the first"
     ]
   }
 }
