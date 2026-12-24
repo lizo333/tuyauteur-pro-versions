@@ -1,17 +1,19 @@
 {
-  "code": 19,
-  "version": "0.5.14",
-  "apk": "TuyauteurPro-essai-0.5.14.apk",
-  "sha256": "c414c391f7e9ced1c0049a98f249217c550328499e48374061299a2d427f9b11",
-  "octets": 14415499,
+  "code": 20,
+  "version": "0.5.15",
+  "apk": "TuyauteurPro-essai-0.5.15.apk",
+  "sha256": "7117b9fc81fd8ec606278ef3eb6d1eff344429b7149aaf246b9d95e83fb45ca9",
+  "octets": 14416355,
   "nouveautes": {
     "fr": [
-      "Coude à facer : le rappel dit à quel bout (celui qui va vers le vertical); tu gardes le côté long, les centres de la ligne ne changent pas et les coupes en tiennent compte",
-      "Bague et bride tournante : la longueur de la bague vient des normes, courte (MSS SP-43) ou longue (ASME B16.9), et se change toujours à la main"
+      "Coude à facer : tu choisis toi-même le bout à facer en touchant le coude",
+      "Notice courte : quel coude, de combien, vers quel bout; « à facer » écrit sur le plan",
+      "Mesure retenue : une mesure entrée une fois (slip-on, ferrule en cédule) est reprise par les pièces pareilles du même diamètre, et reste modifiable"
     ],
     "en": [
-      "Elbow to face: the reminder says which end (the one going to the vertical pipe); keep the long side, the centres of the line do not move and cut lengths take it into account",
-      "Stub end and lap joint flange: the stub end length comes from the standards, short (MSS SP-43) or long (ASME B16.9), and can always be changed by hand"
+      "Elbow to face: pick the end to face yourself by tapping the elbow",
+      "Short notice: which elbow, by how much, toward which end; \"to face\" written on the drawing",
+      "Remembered measurement: a measurement entered once (slip-on, schedule ferrule) is reused by identical parts of the same size, and stays editable"
     ]
   }
 }
