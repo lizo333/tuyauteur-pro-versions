@@ -1,23 +1,17 @@
 {
-  "code": 21,
-  "version": "0.5.16",
-  "apk": "TuyauteurPro-essai-0.5.16.apk",
-  "sha256": "ba982d9bb1d9fc5abd79d042b95d4986e622f1f1c8fc8671c8cf6bf1532921a7",
-  "octets": 14417939,
+  "code": 22,
+  "version": "0.5.17",
+  "apk": "TuyauteurPro-essai-0.5.17.apk",
+  "sha256": "23be2ba6fe003f08168775dd9b442337df1a8322cbfdfe86e39163678f6d5ea2",
+  "octets": 14418707,
   "nouveautes": {
     "fr": [
-      "La barre de navigation est à toi : garde le doigt sur un bouton pour le glisser. Le premier bouton est l'écran qui s'ouvre au démarrage.",
-      "L'onglet « Outils » montre tous les outils. « Personnaliser » choisit ceux qui vont dans la barre.",
-      "Projets ouvre toujours la page de tous tes projets. La flèche de retour d'un dessin ramène à son projet.",
-      "« Mise en plan » à côté de chaque ligne du projet : aperçu, puis enregistrer en PDF ou exporter.",
-      "Les écritures du dessin grossissent quand tu agrandis."
+      "La bulle du numéro d'un tube donne aussi sa longueur de coupe.",
+      "La fenêtre où tu entres une mesure se tasse : glisse-la par son titre pour voir le plan derrière."
     ],
     "en": [
-      "The navigation bar is yours: hold a button to drag it. The first button is the screen that opens at startup.",
-      "The \"Tools\" tab shows every tool. \"Customize\" picks the ones that go in the bar.",
-      "Projects always opens the page of all your projects. A drawing's back arrow returns to its project.",
-      "\"Drawing sheet\" next to each line of a project: preview, then save as PDF or export.",
-      "The text on a drawing grows when you zoom in."
+      "A tube's number bubble now also gives its cut length.",
+      "The window where you enter a measurement moves aside: drag it by its title to see the drawing behind."
     ]
   }
 }
