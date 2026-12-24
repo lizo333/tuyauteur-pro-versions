@@ -1,19 +1,23 @@
 {
-  "code": 23,
-  "version": "0.5.18",
-  "apk": "TuyauteurPro-essai-0.5.18.apk",
-  "sha256": "7df0e48644a3fe307c4eef59d73864b37996ac414e3e9873fcaad1186800198b",
-  "octets": 14423231,
+  "code": 24,
+  "version": "0.5.19",
+  "apk": "TuyauteurPro-essai-0.5.19.apk",
+  "sha256": "13b328db6a76e164e8504c90304233b7071329de4e53978977fac6df25b306b8",
+  "octets": 14898719,
   "nouveautes": {
     "fr": [
-      "Croquis : tes lignes deviennent des profilés. Choisis des lignes, touche « Profilé » : tube carré, tube rond, cornière ou tige ronde.",
-      "« Appliquer à » peut viser toutes les lignes d'une couleur d'un seul coup.",
-      "Deux pièces pareilles qui se suivent sont dessinées coupées à 45. « Ligne simple » ramène la ligne."
+      "Équipement dans une ligne : pompe, réservoir, compteur, filtre, échangeur, clapet, regard vitré, ou « Autre » avec le nom que tu écris",
+      "Partir une ligne d'une pompe : « Pompe ou équipement » en créant la ligne",
+      "Aucune mesure supposée : tu entres la longueur bout à bout, elle est retenue pour le prochain équipement pareil",
+      "Pompe à deux côtés : une mesure par côté, et le diamètre de la sortie au choix",
+      "Nouvelle icône à quatre carrés, noir et orange, et dix icônes au choix dans Paramètres"
     ],
     "en": [
-      "Sketch: your lines become profiles. Pick lines, tap \"Profile\": square tube, round tube, angle or round bar.",
-      "\"Apply to\" can target every line of one colour at once.",
-      "Two matching pieces that follow each other are drawn mitred at 45. \"Plain line\" brings the line back."
+      "Equipment in a line: pump, tank, meter, filter, heat exchanger, check valve, sight glass, or “Other” with the name you write",
+      "Start a line from a pump: “Pump or equipment” when creating the line",
+      "No assumed dimension: you enter the end-to-end length, and it is kept for the next identical equipment",
+      "Two-sided pump: one measurement per side, and the outlet diameter of your choice",
+      "New four-square icon, black and orange, and ten icons to choose from in Settings"
     ]
   }
 }
