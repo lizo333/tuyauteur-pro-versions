@@ -1,0 +1,17 @@
+{
+  "code": 4,
+  "version": "0.4.0",
+  "apk": "TuyauteurPro-essai-0.4.0.apk",
+  "sha256": "1e38fafa9702c2348a07c07861a022d6bb3966b989d80033efa0bd183de99e3c",
+  "octets": 13698528,
+  "nouveautes": {
+    "fr": [
+      "Mise à jour directement dans l'application",
+      "Ligne de fraction toujours horizontale"
+    ],
+    "en": [
+      "Updates from inside the app",
+      "Fraction line always horizontal"
+    ]
+  }
+}
