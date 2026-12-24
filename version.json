@@ -1,17 +1,17 @@
 {
-  "code": 15,
-  "version": "0.5.10",
-  "apk": "TuyauteurPro-essai-0.5.10.apk",
-  "sha256": "245cd8d173fb224834665f116d516358a333a50750809348506e375defd2c046",
-  "octets": 14406663,
+  "code": 16,
+  "version": "0.5.11",
+  "apk": "TuyauteurPro-essai-0.5.11.apk",
+  "sha256": "73bae0c58a8b2e62d7b6a450c7d4047301652227bdfd94eb36d30adc0e8cb48a",
+  "octets": 14409075,
   "nouveautes": {
     "fr": [
-      "Tuyauterie : une mesure de raccord qui manque s'annonce en rouge en haut du panneau, avec un bouton « Entrer la mesure ». Un message de « à régler » t'amène directement au clavier.",
-      "Ligne sanitaire : la bride n'est plus offerte. En cédule, la ferrule reste offerte et sa longueur se mesure."
+      "Brides en cédule : trois modèles au choix. Soudée bout à bout, slip-on (tu entres la distance entre la face du joint et le bout du tuyau, elle s'enlève de la longueur) et bague avec bride tournante (tu entres la longueur de la bague).",
+      "Réducteur excentrique : tu choisis de quel côté va le plat, en le posant ou en touchant la pièce. Le dessin et les élévations suivent."
     ],
     "en": [
-      "Piping: a missing fitting dimension is announced in red at the top of the panel, with an “Enter the dimension” button. A message in the to-fix list takes you straight to the keypad.",
-      "Sanitary line: the flange is no longer offered. On a schedule line, the ferrule stays available and its length is measured."
+      "Schedule pipe flanges: three types. Weld neck, slip-on (enter the distance from the gasket face to the pipe end, it is taken off the length) and stub end with lap joint flange (enter the stub end length).",
+      "Eccentric reducer: choose which side is flat, when placing it or by tapping the part. The drawing and elevations follow."
     ]
   }
 }
