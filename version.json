@@ -1,19 +1,21 @@
 {
-  "code": 10,
-  "version": "0.5.5",
-  "apk": "TuyauteurPro-essai-0.5.5.apk",
-  "sha256": "7446dee5d62d9d92d10bac2e09e5cae4ae3b541ac858d0fe33e0d0dc3706184c",
-  "octets": 14399851,
+  "code": 11,
+  "version": "0.5.6",
+  "apk": "TuyauteurPro-essai-0.5.6.apk",
+  "sha256": "599cfe6cb6357d77b82442fad7778837b9fb51afebb92a414129ae5fa1492b4e",
+  "octets": 14403699,
   "nouveautes": {
     "fr": [
-      "Coude ou té : touche-le, et change la longueur de chaque côté séparément (2 3/4 au lieu de 3, par exemple).",
-      "Offset trop court : tu choisis où couper, sur les deux raccords ou sur un seul.",
-      "Une ligne ou un croquis ouvert sans rien dessiner n'est plus gardé dans « Récents »."
+      "Plan haute pression, au choix : « Normal » ou « Haute pression » quand tu crées une ligne, ou dans « Tube de la ligne ».",
+      "En haute pression, chaque pièce a son repère : les tubes gardent leur numéro, chaque raccord a une bulle numérotée.",
+      "Numéro de coulée de chaque pièce, nom du soudeur et de l'assembleur : touche la pièce, ou ouvre « Coulées et soudeurs ».",
+      "Le plan sort avec le tableau des coulées à côté du dessin et une feuille de traçabilité."
     ],
     "en": [
-      "Elbow or tee: tap it and change the length of each side separately (2 3/4 instead of 3, for example).",
-      "Offset too short: you choose where to cut, both fittings or only one.",
-      "A line or sketch opened without drawing anything is no longer kept in “Recent”."
+      "High-pressure drawing, optional: “Standard” or “High pressure” when you create a line, or in “Line tube”.",
+      "In high pressure, every part has a mark: tubes keep their number, every fitting gets a numbered bubble.",
+      "Heat number for each part, welder and fitter names: tap the part, or open “Heat numbers and welders”.",
+      "The drawing prints with the heat number table beside it and a traceability sheet."
     ]
   }
 }
