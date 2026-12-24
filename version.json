@@ -1,17 +1,17 @@
 {
-  "code": 16,
-  "version": "0.5.11",
-  "apk": "TuyauteurPro-essai-0.5.11.apk",
-  "sha256": "73bae0c58a8b2e62d7b6a450c7d4047301652227bdfd94eb36d30adc0e8cb48a",
-  "octets": 14409075,
+  "code": 17,
+  "version": "0.5.12",
+  "apk": "TuyauteurPro-essai-0.5.12.apk",
+  "sha256": "3caf06cbc56ee6677baf63aac0c77ebf8ee44b995befd1d48cbbbd8106a687f5",
+  "octets": 14411999,
   "nouveautes": {
     "fr": [
-      "Brides en cédule : trois modèles au choix. Soudée bout à bout, slip-on (tu entres la distance entre la face du joint et le bout du tuyau, elle s'enlève de la longueur) et bague avec bride tournante (tu entres la longueur de la bague).",
-      "Réducteur excentrique : tu choisis de quel côté va le plat, en le posant ou en touchant la pièce. Le dessin et les élévations suivent."
+      "Tourner un coude : touche le coude, puis « Tourner le coude ». Tu choisis l'angle (10°, par exemple) et le côté. Le coude reste le même, le tuyau qui part change de direction.",
+      "Insérer un compteur : touche un tube, puis « Insérer un compteur ». Les deux réduits excentriques, les ferrules et l'appareil se posent d'un coup, et la ligne garde sa longueur."
     ],
     "en": [
-      "Schedule pipe flanges: three types. Weld neck, slip-on (enter the distance from the gasket face to the pipe end, it is taken off the length) and stub end with lap joint flange (enter the stub end length).",
-      "Eccentric reducer: choose which side is flat, when placing it or by tapping the part. The drawing and elevations follow."
+      "Rotate an elbow: tap the elbow, then “Rotate the elbow”. Choose the angle (10°, for example) and the side. The elbow stays the same, the outgoing pipe changes direction.",
+      "Insert a meter: tap a tube, then “Insert a meter”. Both eccentric reducers, the ferrules and the device are placed in one go, and the line keeps its length."
     ]
   }
 }
