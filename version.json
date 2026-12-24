@@ -1,19 +1,17 @@
 {
-  "code": 7,
-  "version": "0.5.2",
-  "apk": "TuyauteurPro-essai-0.5.2.apk",
-  "sha256": "797efda0cc736bd20a9047eba6eb36b6fab14baea9691a93c84c3147b63484d7",
-  "octets": 14395599,
+  "code": 8,
+  "version": "0.5.3",
+  "apk": "TuyauteurPro-essai-0.5.3.apk",
+  "sha256": "18113d101a5bd4d7dfcf2f0aa1064ad165fa5cebaacbf9d320aa1a8a9a7c928c",
+  "octets": 14396835,
   "nouveautes": {
     "fr": [
-      "Éditeur isométrique : une cote sous le minimum entre deux raccords est arrêtée (ex. 6 po entre deux coudes 90° en 2 po)",
-      "Trois choix : mettre le minimum, garder ta cote et raccourcir les coudes ou les tés, ou annuler",
-      "Offset 45° : l'offset minimal est donné"
+      "Tourner le dessin au doigt : touche « Tourner la vue », puis glisse sur le dessin (tuyauterie et Croquis)",
+      "Directions en flèches, comme on les voit à l'écran, à la place de Nord, Sud, Est, Ouest"
     ],
     "en": [
-      "Isometric editor: a dimension under the minimum between two fittings is stopped (e.g. 6 in between two 2 in 90° elbows)",
-      "Three choices: use the minimum, keep your dimension and trim the elbows or tees, or cancel",
-      "45° offset: the minimum offset is shown"
+      "Rotate the drawing with a finger: tap “Rotate the view”, then drag on the drawing (piping and Sketch)",
+      "Directions shown as arrows, as seen on screen, instead of North, South, East, West"
     ]
   }
 }
