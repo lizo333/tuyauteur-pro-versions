@@ -1,15 +1,19 @@
 {
-  "code": 6,
-  "version": "0.5.1",
-  "apk": "TuyauteurPro-essai-0.5.1.apk",
-  "sha256": "bcaa92c49c0539b2fbc5cd4e6cb6b306cfbb6aa332204e9ab6046337c0e08e51",
-  "octets": 14392691,
+  "code": 7,
+  "version": "0.5.2",
+  "apk": "TuyauteurPro-essai-0.5.2.apk",
+  "sha256": "797efda0cc736bd20a9047eba6eb36b6fab14baea9691a93c84c3147b63484d7",
+  "octets": 14395599,
   "nouveautes": {
     "fr": [
-      "Barre de navigation : ajoute tes outils préférés sous Paramètres (Accueil, Personnaliser, touche « Barre »)"
+      "Éditeur isométrique : une cote sous le minimum entre deux raccords est arrêtée (ex. 6 po entre deux coudes 90° en 2 po)",
+      "Trois choix : mettre le minimum, garder ta cote et raccourcir les coudes ou les tés, ou annuler",
+      "Offset 45° : l'offset minimal est donné"
     ],
     "en": [
-      "Navigation bar: add your favourite tools under Settings (Home, Customize, “Bar” key)"
+      "Isometric editor: a dimension under the minimum between two fittings is stopped (e.g. 6 in between two 2 in 90° elbows)",
+      "Three choices: use the minimum, keep your dimension and trim the elbows or tees, or cancel",
+      "45° offset: the minimum offset is shown"
     ]
   }
 }
