@@ -1,17 +1,19 @@
 {
-  "code": 22,
-  "version": "0.5.17",
-  "apk": "TuyauteurPro-essai-0.5.17.apk",
-  "sha256": "23be2ba6fe003f08168775dd9b442337df1a8322cbfdfe86e39163678f6d5ea2",
-  "octets": 14418707,
+  "code": 23,
+  "version": "0.5.18",
+  "apk": "TuyauteurPro-essai-0.5.18.apk",
+  "sha256": "7df0e48644a3fe307c4eef59d73864b37996ac414e3e9873fcaad1186800198b",
+  "octets": 14423231,
   "nouveautes": {
     "fr": [
-      "La bulle du numéro d'un tube donne aussi sa longueur de coupe.",
-      "La fenêtre où tu entres une mesure se tasse : glisse-la par son titre pour voir le plan derrière."
+      "Croquis : tes lignes deviennent des profilés. Choisis des lignes, touche « Profilé » : tube carré, tube rond, cornière ou tige ronde.",
+      "« Appliquer à » peut viser toutes les lignes d'une couleur d'un seul coup.",
+      "Deux pièces pareilles qui se suivent sont dessinées coupées à 45. « Ligne simple » ramène la ligne."
     ],
     "en": [
-      "A tube's number bubble now also gives its cut length.",
-      "The window where you enter a measurement moves aside: drag it by its title to see the drawing behind."
+      "Sketch: your lines become profiles. Pick lines, tap \"Profile\": square tube, round tube, angle or round bar.",
+      "\"Apply to\" can target every line of one colour at once.",
+      "Two matching pieces that follow each other are drawn mitred at 45. \"Plain line\" brings the line back."
     ]
   }
 }
