@@ -1,23 +1,15 @@
 {
-  "code": 5,
-  "version": "0.5.0",
-  "apk": "TuyauteurPro-essai-0.5.0.apk",
-  "sha256": "a04d31b168771523b4c30539a24159c9171fa235982534032f35c2cf72649d63",
-  "octets": 14404781,
+  "code": 6,
+  "version": "0.5.1",
+  "apk": "TuyauteurPro-essai-0.5.1.apk",
+  "sha256": "bcaa92c49c0539b2fbc5cd4e6cb6b306cfbb6aa332204e9ab6046337c0e08e51",
+  "octets": 14392691,
   "nouveautes": {
     "fr": [
-      "Tuyauterie : catalogues sanitaire et cédule, offsets, longueurs de coupe",
-      "Éditeur isométrique : ligne complète, coupes et liste du matériel",
-      "Croquis : dessin au doigt, cotes, calques, photos",
-      "Projets, révisions, exports PDF, DXF, CSV, PNG et SVG",
-      "Synchronisation facultative entre tes appareils par un fichier"
+      "Barre de navigation : ajoute tes outils préférés sous Paramètres (Accueil, Personnaliser, touche « Barre »)"
     ],
     "en": [
-      "Piping: sanitary and schedule catalogues, offsets, cut lengths",
-      "Isometric editor: full line, cut list and bill of materials",
-      "Sketch: finger drawing, dimensions, layers, photos",
-      "Projects, revisions, PDF, DXF, CSV, PNG and SVG exports",
-      "Optional sync between your devices through a file"
+      "Navigation bar: add your favourite tools under Settings (Home, Customize, “Bar” key)"
     ]
   }
 }
