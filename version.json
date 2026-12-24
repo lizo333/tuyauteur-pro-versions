@@ -1,17 +1,21 @@
 {
-  "code": 8,
-  "version": "0.5.3",
-  "apk": "TuyauteurPro-essai-0.5.3.apk",
-  "sha256": "18113d101a5bd4d7dfcf2f0aa1064ad165fa5cebaacbf9d320aa1a8a9a7c928c",
-  "octets": 14396835,
+  "code": 9,
+  "version": "0.5.4",
+  "apk": "TuyauteurPro-essai-0.5.4.apk",
+  "sha256": "ed3fcd05cf92fe59cb5efb1af2eea590abea0d57e53f58296b1c6195d714bd8f",
+  "octets": 14397987,
   "nouveautes": {
     "fr": [
-      "Tourner le dessin au doigt : touche « Tourner la vue », puis glisse sur le dessin (tuyauterie et Croquis)",
-      "Directions en flèches, comme on les voit à l'écran, à la place de Nord, Sud, Est, Ouest"
+      "Orbite : un seul bouton, plus de petite fenêtre. Allumé, un doigt sur le dessin le tourne dans tous les sens",
+      "Croquis : chaque trait est une ligne à part, on en choisit une seule",
+      "Croquis : des lignes libres ne cachent plus rien derrière elles",
+      "Unités au choix dans Affichage et Feuille, avec pouces et millimètres ensemble"
     ],
     "en": [
-      "Rotate the drawing with a finger: tap “Rotate the view”, then drag on the drawing (piping and Sketch)",
-      "Directions shown as arrows, as seen on screen, instead of North, South, East, West"
+      "Orbit: a single button, no more small window. When on, one finger turns the drawing every way",
+      "Sketch: every stroke is its own line, pick just one",
+      "Sketch: loose lines no longer hide what is behind them",
+      "Units of your choice in Display and Sheet, with inches and millimetres together"
     ]
   }
 }
