@@ -1,15 +1,19 @@
 {
-  "code": 13,
-  "version": "0.5.8",
-  "apk": "TuyauteurPro-essai-0.5.8.apk",
-  "sha256": "4c8c97eea121a6b69a94af5f4066311dcf82e346fe7f63fa751a9a1345714dd6",
-  "octets": 14404951,
+  "code": 14,
+  "version": "0.5.9",
+  "apk": "TuyauteurPro-essai-0.5.9.apk",
+  "sha256": "282ebbf4b88902b78b1fb26e29c0fcc3cc4d6d99dfac612d46919e82f7b9b145",
+  "octets": 14406569,
   "nouveautes": {
     "fr": [
-      "Calculatrice : une seule ligne par fraction. Les touches de fractions s'écrivent maintenant 3/16, comme la touche du bas de la colonne."
+      "Chaque bouton change de couleur tant que tu appuies dessus. La couleur se choisit dans Paramètres, sous « Couleur au toucher ».",
+      "Calculatrice : les fractions s'écrivent sur une ligne à l'écran, comme sur les touches (7 11/16).",
+      "Éditeur : le petit repère à trois flèches montre X, Y, Z."
     ],
     "en": [
-      "Calculator: a single line per fraction. Fraction keys now read 3/16, like the key at the bottom of the column."
+      "Every button changes colour while you press it. Pick the colour in Settings, under “Touch colour”.",
+      "Calculator: fractions are written on one line on the display, like on the keys (7 11/16).",
+      "Editor: the small three-arrow marker shows X, Y, Z."
     ]
   }
 }
