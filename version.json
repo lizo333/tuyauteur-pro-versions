@@ -1,9 +1,9 @@
 {
-  "code": 29,
-  "version": "0.5.24",
-  "apk": "TuyauteurPro-essai-0.5.24.apk",
-  "sha256": "dd72f15e7c0e20ebdc5f5c6efbde9a9bc954ffce9ea14b4c026ab070b7c57933",
-  "octets": 15522383,
+  "code": 30,
+  "version": "0.5.25",
+  "apk": "TuyauteurPro-essai-0.5.25.apk",
+  "sha256": "ce3773d44c9b3f49c12738bc2420385bf5ed05fb269e75181670a774ad78bbc4",
+  "octets": 15522403,
   "nouveautes": {
     "fr": [
       "Croquis : chaque plaque pliée est donnée à plat, avec un DXF grandeur réelle pour le laser (contour, trous, lignes de pli)",
