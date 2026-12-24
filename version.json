@@ -1,17 +1,17 @@
 {
-  "code": 18,
-  "version": "0.5.13",
-  "apk": "TuyauteurPro-essai-0.5.13.apk",
-  "sha256": "149a23c7380eca2c5388ae516d7e42bc9b55038b441a1fc0eac4daa12c4d7778",
-  "octets": 14414611,
+  "code": 19,
+  "version": "0.5.14",
+  "apk": "TuyauteurPro-essai-0.5.14.apk",
+  "sha256": "c414c391f7e9ced1c0049a98f249217c550328499e48374061299a2d427f9b11",
+  "octets": 14415499,
   "nouveautes": {
     "fr": [
-      "Pente sur un tuyau horizontal ou sur toute la ligne : en %, en degrés ou en pouces au pied, qui monte ou qui descend",
-      "Le tuyau vertical qui suit s'ajuste tout seul; un rappel dit de combien facer le coude, et les tuyaux restent coupés d'équerre"
+      "Coude à facer : le rappel dit à quel bout (celui qui va vers le vertical); tu gardes le côté long, les centres de la ligne ne changent pas et les coupes en tiennent compte",
+      "Bague et bride tournante : la longueur de la bague vient des normes, courte (MSS SP-43) ou longue (ASME B16.9), et se change toujours à la main"
     ],
     "en": [
-      "Slope on a horizontal pipe or on the whole line: in %, degrees or inches per foot, rising or falling",
-      "The vertical pipe that follows adjusts by itself; a reminder says how much to face the elbow, and pipes stay cut square"
+      "Elbow to face: the reminder says which end (the one going to the vertical pipe); keep the long side, the centres of the line do not move and cut lengths take it into account",
+      "Stub end and lap joint flange: the stub end length comes from the standards, short (MSS SP-43) or long (ASME B16.9), and can always be changed by hand"
     ]
   }
 }
