@@ -1,23 +1,21 @@
 {
-  "code": 24,
-  "version": "0.5.19",
-  "apk": "TuyauteurPro-essai-0.5.19.apk",
-  "sha256": "13b328db6a76e164e8504c90304233b7071329de4e53978977fac6df25b306b8",
-  "octets": 14898719,
+  "code": 25,
+  "version": "0.5.20",
+  "apk": "TuyauteurPro-essai-0.5.20.apk",
+  "sha256": "d649ce99257a034e1f8ccbac9da8cd5eefca423cc1628d34a0fea21421a19bcb",
+  "octets": 14901359,
   "nouveautes": {
     "fr": [
-      "Équipement dans une ligne : pompe, réservoir, compteur, filtre, échangeur, clapet, regard vitré, ou « Autre » avec le nom que tu écris",
-      "Partir une ligne d'une pompe : « Pompe ou équipement » en créant la ligne",
-      "Aucune mesure supposée : tu entres la longueur bout à bout, elle est retenue pour le prochain équipement pareil",
-      "Pompe à deux côtés : une mesure par côté, et le diamètre de la sortie au choix",
-      "Nouvelle icône à quatre carrés, noir et orange, et dix icônes au choix dans Paramètres"
+      "Mise en plan : le dessin, la liste de coupe et la liste du matériel sur la même feuille lettre",
+      "Tu choisis les feuilles à imprimer ou à envoyer, et les colonnes des listes",
+      "Coude à facer : le joint entouré en couleur sur le coude, plus de notice rouge",
+      "Croquis : chaque cornière se tourne à part; cadre à 45 et pattes d'équerre"
     ],
     "en": [
-      "Equipment in a line: pump, tank, meter, filter, heat exchanger, check valve, sight glass, or “Other” with the name you write",
-      "Start a line from a pump: “Pump or equipment” when creating the line",
-      "No assumed dimension: you enter the end-to-end length, and it is kept for the next identical equipment",
-      "Two-sided pump: one measurement per side, and the outlet diameter of your choice",
-      "New four-square icon, black and orange, and ten icons to choose from in Settings"
+      "Drawing sheet: the drawing, the cut list and the bill of materials on one letter sheet",
+      "Choose which sheets to print or send, and which columns the lists show",
+      "Elbow to face: the joint circled in colour on the elbow, no more red notice",
+      "Sketch: each angle turns on its own; mitred frame and square-cut legs"
     ]
   }
 }
