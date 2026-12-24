@@ -1,21 +1,19 @@
 {
-  "code": 9,
-  "version": "0.5.4",
-  "apk": "TuyauteurPro-essai-0.5.4.apk",
-  "sha256": "ed3fcd05cf92fe59cb5efb1af2eea590abea0d57e53f58296b1c6195d714bd8f",
-  "octets": 14397987,
+  "code": 10,
+  "version": "0.5.5",
+  "apk": "TuyauteurPro-essai-0.5.5.apk",
+  "sha256": "7446dee5d62d9d92d10bac2e09e5cae4ae3b541ac858d0fe33e0d0dc3706184c",
+  "octets": 14399851,
   "nouveautes": {
     "fr": [
-      "Orbite : un seul bouton, plus de petite fenêtre. Allumé, un doigt sur le dessin le tourne dans tous les sens",
-      "Croquis : chaque trait est une ligne à part, on en choisit une seule",
-      "Croquis : des lignes libres ne cachent plus rien derrière elles",
-      "Unités au choix dans Affichage et Feuille, avec pouces et millimètres ensemble"
+      "Coude ou té : touche-le, et change la longueur de chaque côté séparément (2 3/4 au lieu de 3, par exemple).",
+      "Offset trop court : tu choisis où couper, sur les deux raccords ou sur un seul.",
+      "Une ligne ou un croquis ouvert sans rien dessiner n'est plus gardé dans « Récents »."
     ],
     "en": [
-      "Orbit: a single button, no more small window. When on, one finger turns the drawing every way",
-      "Sketch: every stroke is its own line, pick just one",
-      "Sketch: loose lines no longer hide what is behind them",
-      "Units of your choice in Display and Sheet, with inches and millimetres together"
+      "Elbow or tee: tap it and change the length of each side separately (2 3/4 instead of 3, for example).",
+      "Offset too short: you choose where to cut, both fittings or only one.",
+      "A line or sketch opened without drawing anything is no longer kept in “Recent”."
     ]
   }
 }
