@@ -1,17 +1,17 @@
 {
-  "code": 17,
-  "version": "0.5.12",
-  "apk": "TuyauteurPro-essai-0.5.12.apk",
-  "sha256": "3caf06cbc56ee6677baf63aac0c77ebf8ee44b995befd1d48cbbbd8106a687f5",
-  "octets": 14411999,
+  "code": 18,
+  "version": "0.5.13",
+  "apk": "TuyauteurPro-essai-0.5.13.apk",
+  "sha256": "149a23c7380eca2c5388ae516d7e42bc9b55038b441a1fc0eac4daa12c4d7778",
+  "octets": 14414611,
   "nouveautes": {
     "fr": [
-      "Tourner un coude : touche le coude, puis « Tourner le coude ». Tu choisis l'angle (10°, par exemple) et le côté. Le coude reste le même, le tuyau qui part change de direction.",
-      "Insérer un compteur : touche un tube, puis « Insérer un compteur ». Les deux réduits excentriques, les ferrules et l'appareil se posent d'un coup, et la ligne garde sa longueur."
+      "Pente sur un tuyau horizontal ou sur toute la ligne : en %, en degrés ou en pouces au pied, qui monte ou qui descend",
+      "Le tuyau vertical qui suit s'ajuste tout seul; un rappel dit de combien facer le coude, et les tuyaux restent coupés d'équerre"
     ],
     "en": [
-      "Rotate an elbow: tap the elbow, then “Rotate the elbow”. Choose the angle (10°, for example) and the side. The elbow stays the same, the outgoing pipe changes direction.",
-      "Insert a meter: tap a tube, then “Insert a meter”. Both eccentric reducers, the ferrules and the device are placed in one go, and the line keeps its length."
+      "Slope on a horizontal pipe or on the whole line: in %, degrees or inches per foot, rising or falling",
+      "The vertical pipe that follows adjusts by itself; a reminder says how much to face the elbow, and pipes stay cut square"
     ]
   }
 }
