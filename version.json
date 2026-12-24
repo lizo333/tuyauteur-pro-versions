@@ -1,27 +1,25 @@
 {
-  "code": 28,
-  "version": "0.5.23",
-  "apk": "TuyauteurPro-essai-0.5.23.apk",
-  "sha256": "c3e7568be0d4116dd0bfc126d82d9cce585a7f6ec087c369ce2b6106c822033c",
-  "octets": 15512687,
+  "code": 29,
+  "version": "0.5.24",
+  "apk": "TuyauteurPro-essai-0.5.24.apk",
+  "sha256": "dd72f15e7c0e20ebdc5f5c6efbde9a9bc954ffce9ea14b4c026ab070b7c57933",
+  "octets": 15522383,
   "nouveautes": {
     "fr": [
-      "Ligne en boucle (manifold) : un bout se soude à un point de la ligne",
-      "Té posé au centre d'un tube ou à une mesure d'un bout; té réduit de chaque côté",
-      "Équipement soudé, ferrulé ou à brides, avec ses ferrules dessinées",
-      "Mise en plan : vues de face, de côté, de dessus et isométrique, au choix",
-      "Croquis : plaque ou fer plat, plaque pliée, trous en rangée ou en grille",
-      "Croquis : feuille avec une bulle par pièce et la liste de coupe à côté",
-      "Bouton « Partager le PDF »"
+      "Croquis : chaque plaque pliée est donnée à plat, avec un DXF grandeur réelle pour le laser (contour, trous, lignes de pli)",
+      "Rabats : un pli sur chaque bord d'une plaque; plaque roulée et coins arrondis",
+      "Dossier de plans monté feuille par feuille : 3D, vues, bulles et liste, liste de coupe, laser, pliage",
+      "Export STEP du croquis pour Fusion ou une autre CAO",
+      "Ligne à branches : longueur, coudes et volume comparés pour chaque sortie",
+      "Valeurs de pli de départ (rayon = épaisseur, K 0,446) : à confirmer avec l'atelier qui plie"
     ],
     "en": [
-      "Looped line (manifold): an end welds to a point of the line",
-      "Tee placed at the middle of a tube or at a distance from an end; tee reduced on both sides",
-      "Equipment welded, ferruled or flanged, with its ferrules drawn",
-      "Drawing sheets: front, side, top and isometric views, your choice",
-      "Sketch: plate or flat bar, bent plate, holes in a row or a grid",
-      "Sketch: sheet with a balloon on each part and the cut list beside it",
-      "“Share the PDF” button"
+      "Sketch: each bent plate is given flat, with a full-size DXF for the laser (outline, holes, bend lines)",
+      "Flanges: one bend on each edge of a plate; rolled plate and rounded corners",
+      "Drawing set built sheet by sheet: 3D, views, balloons and list, cut list, laser, bending",
+      "STEP export of the sketch for Fusion or another CAD",
+      "Branched line: length, elbows and volume compared for each outlet",
+      "Starting bend values (radius = thickness, K 0.446): confirm with the shop that bends"
     ]
   }
 }
