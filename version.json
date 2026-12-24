@@ -1,23 +1,21 @@
 {
-  "code": 26,
-  "version": "0.5.21",
-  "apk": "TuyauteurPro-essai-0.5.21.apk",
-  "sha256": "ec028466a851d3ba618a8ebf7b82158b9a3220f854bbdaa11610402ef5089998",
-  "octets": 14905211,
+  "code": 25,
+  "version": "0.5.20",
+  "apk": "TuyauteurPro-essai-0.5.20.apk",
+  "sha256": "d649ce99257a034e1f8ccbac9da8cd5eefca423cc1628d34a0fea21421a19bcb",
+  "octets": 14901359,
   "nouveautes": {
     "fr": [
-      "Équipement : les mesures de la ligne s'arrêtent à ses deux faces, et sa longueur a sa propre cote",
-      "Croquis à l'échelle : tout ce qui est relié suit; bouton pour mettre le dessin aux mesures écrites",
-      "Croquis : « Annuler » ne défait plus la rotation de la vue",
-      "Android : un export s'enregistre sur l'appareil ou se partage, au choix",
-      "Le mode sombre marche aussi avec des couleurs personnalisées"
+      "Mise en plan : le dessin, la liste de coupe et la liste du matériel sur la même feuille lettre",
+      "Tu choisis les feuilles à imprimer ou à envoyer, et les colonnes des listes",
+      "Coude à facer : le joint entouré en couleur sur le coude, plus de notice rouge",
+      "Croquis : chaque cornière se tourne à part; cadre à 45 et pattes d'équerre"
     ],
     "en": [
-      "Equipment: line measurements stop at its two faces, and its length has its own dimension",
-      "Sketch to scale: everything attached follows; one button sets the drawing to the written measurements",
-      "Sketch: Undo no longer undoes the view rotation",
-      "Android: an export is saved on the device or shared, your choice",
-      "Dark mode also works with custom colours"
+      "Drawing sheet: the drawing, the cut list and the bill of materials on one letter sheet",
+      "Choose which sheets to print or send, and which columns the lists show",
+      "Elbow to face: the joint circled in colour on the elbow, no more red notice",
+      "Sketch: each angle turns on its own; mitred frame and square-cut legs"
     ]
   }
 }
