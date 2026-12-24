@@ -1,19 +1,23 @@
 {
-  "code": 20,
-  "version": "0.5.15",
-  "apk": "TuyauteurPro-essai-0.5.15.apk",
-  "sha256": "7117b9fc81fd8ec606278ef3eb6d1eff344429b7149aaf246b9d95e83fb45ca9",
-  "octets": 14416355,
+  "code": 21,
+  "version": "0.5.16",
+  "apk": "TuyauteurPro-essai-0.5.16.apk",
+  "sha256": "ba982d9bb1d9fc5abd79d042b95d4986e622f1f1c8fc8671c8cf6bf1532921a7",
+  "octets": 14417939,
   "nouveautes": {
     "fr": [
-      "Coude à facer : tu choisis toi-même le bout à facer en touchant le coude",
-      "Notice courte : quel coude, de combien, vers quel bout; « à facer » écrit sur le plan",
-      "Mesure retenue : une mesure entrée une fois (slip-on, ferrule en cédule) est reprise par les pièces pareilles du même diamètre, et reste modifiable"
+      "La barre de navigation est à toi : garde le doigt sur un bouton pour le glisser. Le premier bouton est l'écran qui s'ouvre au démarrage.",
+      "L'onglet « Outils » montre tous les outils. « Personnaliser » choisit ceux qui vont dans la barre.",
+      "Projets ouvre toujours la page de tous tes projets. La flèche de retour d'un dessin ramène à son projet.",
+      "« Mise en plan » à côté de chaque ligne du projet : aperçu, puis enregistrer en PDF ou exporter.",
+      "Les écritures du dessin grossissent quand tu agrandis."
     ],
     "en": [
-      "Elbow to face: pick the end to face yourself by tapping the elbow",
-      "Short notice: which elbow, by how much, toward which end; \"to face\" written on the drawing",
-      "Remembered measurement: a measurement entered once (slip-on, schedule ferrule) is reused by identical parts of the same size, and stays editable"
+      "The navigation bar is yours: hold a button to drag it. The first button is the screen that opens at startup.",
+      "The \"Tools\" tab shows every tool. \"Customize\" picks the ones that go in the bar.",
+      "Projects always opens the page of all your projects. A drawing's back arrow returns to its project.",
+      "\"Drawing sheet\" next to each line of a project: preview, then save as PDF or export.",
+      "The text on a drawing grows when you zoom in."
     ]
   }
 }
