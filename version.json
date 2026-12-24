@@ -1,21 +1,19 @@
 {
-  "code": 11,
-  "version": "0.5.6",
-  "apk": "TuyauteurPro-essai-0.5.6.apk",
-  "sha256": "599cfe6cb6357d77b82442fad7778837b9fb51afebb92a414129ae5fa1492b4e",
-  "octets": 14403699,
+  "code": 12,
+  "version": "0.5.7",
+  "apk": "TuyauteurPro-essai-0.5.7.apk",
+  "sha256": "e226d56dd518aa0e0c94111a644c1c854c5be7b4919987be9932792b53036a1d",
+  "octets": 14404939,
   "nouveautes": {
     "fr": [
-      "Plan haute pression, au choix : « Normal » ou « Haute pression » quand tu crées une ligne, ou dans « Tube de la ligne ».",
-      "En haute pression, chaque pièce a son repère : les tubes gardent leur numéro, chaque raccord a une bulle numérotée.",
-      "Numéro de coulée de chaque pièce, nom du soudeur et de l'assembleur : touche la pièce, ou ouvre « Coulées et soudeurs ».",
-      "Le plan sort avec le tableau des coulées à côté du dessin et une feuille de traçabilité."
+      "Calculatrice : nouveau modèle D. Les gros chiffres, puis la colonne de fractions prêtes, puis les petits claviers décalés avec la ligne en angle.",
+      "Les modèles A, B et C se choisissent dans Paramètres, sous « Modèle de calculatrice ».",
+      "Tes couleurs restent un choix à part."
     ],
     "en": [
-      "High-pressure drawing, optional: “Standard” or “High pressure” when you create a line, or in “Line tube”.",
-      "In high pressure, every part has a mark: tubes keep their number, every fitting gets a numbered bubble.",
-      "Heat number for each part, welder and fitter names: tap the part, or open “Heat numbers and welders”.",
-      "The drawing prints with the heat number table beside it and a traceability sheet."
+      "Calculator: new layout D. Large digits, then the column of ready-made fractions, then the offset small keypads with the slanted line.",
+      "Layouts A, B and C can be chosen in Settings, under “Calculator layout”.",
+      "Your colours remain a separate choice."
     ]
   }
 }
