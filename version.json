@@ -1,19 +1,17 @@
 {
-  "code": 14,
-  "version": "0.5.9",
-  "apk": "TuyauteurPro-essai-0.5.9.apk",
-  "sha256": "282ebbf4b88902b78b1fb26e29c0fcc3cc4d6d99dfac612d46919e82f7b9b145",
-  "octets": 14406569,
+  "code": 15,
+  "version": "0.5.10",
+  "apk": "TuyauteurPro-essai-0.5.10.apk",
+  "sha256": "245cd8d173fb224834665f116d516358a333a50750809348506e375defd2c046",
+  "octets": 14406663,
   "nouveautes": {
     "fr": [
-      "Chaque bouton change de couleur tant que tu appuies dessus. La couleur se choisit dans Paramètres, sous « Couleur au toucher ».",
-      "Calculatrice : les fractions s'écrivent sur une ligne à l'écran, comme sur les touches (7 11/16).",
-      "Éditeur : le petit repère à trois flèches montre X, Y, Z."
+      "Tuyauterie : une mesure de raccord qui manque s'annonce en rouge en haut du panneau, avec un bouton « Entrer la mesure ». Un message de « à régler » t'amène directement au clavier.",
+      "Ligne sanitaire : la bride n'est plus offerte. En cédule, la ferrule reste offerte et sa longueur se mesure."
     ],
     "en": [
-      "Every button changes colour while you press it. Pick the colour in Settings, under “Touch colour”.",
-      "Calculator: fractions are written on one line on the display, like on the keys (7 11/16).",
-      "Editor: the small three-arrow marker shows X, Y, Z."
+      "Piping: a missing fitting dimension is announced in red at the top of the panel, with an “Enter the dimension” button. A message in the to-fix list takes you straight to the keypad.",
+      "Sanitary line: the flange is no longer offered. On a schedule line, the ferrule stays available and its length is measured."
     ]
   }
 }
