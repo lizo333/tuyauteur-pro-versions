@@ -1,17 +1,23 @@
 {
-  "code": 4,
-  "version": "0.4.0",
-  "apk": "TuyauteurPro-essai-0.4.0.apk",
-  "sha256": "1e38fafa9702c2348a07c07861a022d6bb3966b989d80033efa0bd183de99e3c",
-  "octets": 13698528,
+  "code": 5,
+  "version": "0.5.0",
+  "apk": "TuyauteurPro-essai-0.5.0.apk",
+  "sha256": "a04d31b168771523b4c30539a24159c9171fa235982534032f35c2cf72649d63",
+  "octets": 14404781,
   "nouveautes": {
     "fr": [
-      "Mise à jour directement dans l'application",
-      "Ligne de fraction toujours horizontale"
+      "Tuyauterie : catalogues sanitaire et cédule, offsets, longueurs de coupe",
+      "Éditeur isométrique : ligne complète, coupes et liste du matériel",
+      "Croquis : dessin au doigt, cotes, calques, photos",
+      "Projets, révisions, exports PDF, DXF, CSV, PNG et SVG",
+      "Synchronisation facultative entre tes appareils par un fichier"
     ],
     "en": [
-      "Updates from inside the app",
-      "Fraction line always horizontal"
+      "Piping: sanitary and schedule catalogues, offsets, cut lengths",
+      "Isometric editor: full line, cut list and bill of materials",
+      "Sketch: finger drawing, dimensions, layers, photos",
+      "Projects, revisions, PDF, DXF, CSV, PNG and SVG exports",
+      "Optional sync between your devices through a file"
     ]
   }
 }
