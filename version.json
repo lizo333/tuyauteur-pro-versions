@@ -1,23 +1,17 @@
 {
-  "code": 32,
-  "version": "0.5.27",
-  "apk": "TuyauteurPro-essai-0.5.27.apk",
-  "sha256": "90294af8fa6e1658d2c5d4af94d0619490d03d743e54844b001404457cb5c67b",
-  "octets": 15523447,
+  "code": 33,
+  "version": "0.5.28",
+  "apk": "TuyauteurPro-essai-0.5.28.apk",
+  "sha256": "6c7e102532873fa4509116fb724c7f19bf9479a5695e81e3a369c8d36a5e99a2",
+  "octets": 15523503,
   "nouveautes": {
     "fr": [
-      "Ligne de tuyauterie : glisse la barre entre le dessin et les boutons pour régler la hauteur du dessin; elle est retenue",
-      "Le bouton aux quatre coins cache tous les boutons; « Revenir aux boutons » les ramène",
-      "Boutons + et − pour grossir le dessin, dans la ligne et le Croquis",
-      "Croquis : « Tout voir » remplit l'écran d'un cellulaire",
-      "La colonne de boutons à droite du dessin ne se coupe plus"
+      "Croquis : zoomer à deux doigts après avoir glissé sur une pièce ne fait plus disparaître « Longueur » et ne déplace rien",
+      "Depuis la 0.5.27 : hauteur du dessin réglable par la barre, boutons + et −"
     ],
     "en": [
-      "Pipe line: drag the bar between the drawing and the buttons to set the drawing height; it is remembered",
-      "The four-corner button hides all the buttons; \"Back to the buttons\" brings them back",
-      "+ and − buttons to zoom, in the line and the Sketch",
-      "Sketch: \"See all\" fills a phone screen",
-      "The button column beside the drawing is no longer cut off"
+      "Sketch: pinching after sliding on a part no longer hides \"Length\" and moves nothing",
+      "Since 0.5.27: drawing height set with the bar, + and − buttons"
     ]
   }
 }
