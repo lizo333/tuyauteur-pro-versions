@@ -1,17 +1,19 @@
 {
-  "code": 33,
-  "version": "0.5.28",
-  "apk": "TuyauteurPro-essai-0.5.28.apk",
-  "sha256": "6c7e102532873fa4509116fb724c7f19bf9479a5695e81e3a369c8d36a5e99a2",
-  "octets": 15523503,
+  "code": 34,
+  "version": "0.5.29",
+  "apk": "TuyauteurPro-essai-0.5.29.apk",
+  "sha256": "0f3b322cfacd3ef08fe1d7c61ac19f478ac85b2930a760c44122fd8122f4e014",
+  "octets": 15524351,
   "nouveautes": {
     "fr": [
-      "Croquis : zoomer à deux doigts après avoir glissé sur une pièce ne fait plus disparaître « Longueur » et ne déplace rien",
-      "Depuis la 0.5.27 : hauteur du dessin réglable par la barre, boutons + et −"
+      "Croquis : sur une pièce en profilé, la longueur tapée devient la vraie longueur, même en croquis libre",
+      "Si une mesure écrite n'est pas appliquée au dessin, la liste de coupe le dit en rouge et offre de l'accorder d'un toucher",
+      "Le DXF pour le laser et le STEP sont refusés tant que le dessin contredit une mesure écrite"
     ],
     "en": [
-      "Sketch: pinching after sliding on a part no longer hides \"Length\" and moves nothing",
-      "Since 0.5.27: drawing height set with the bar, + and − buttons"
+      "Sketch: on a profile, the typed length becomes the real length, even in a free sketch",
+      "If a written measurement is not applied to the drawing, the cut list says so in red and offers to match it in one tap",
+      "Laser DXF and STEP are refused while the drawing contradicts a written measurement"
     ]
   }
 }
