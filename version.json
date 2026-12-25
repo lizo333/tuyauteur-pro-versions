@@ -1,25 +1,25 @@
 {
-  "code": 35,
-  "version": "0.5.30",
-  "apk": "TuyauteurPro-essai-0.5.30.apk",
-  "sha256": "d3378c56f4e5e304d0cb1e60c8945f0dfb02052bc4021e34dd6e786b78eda150",
-  "octets": 15525455,
+  "code": 36,
+  "version": "0.5.31",
+  "apk": "TuyauteurPro-essai-0.5.31.apk",
+  "sha256": "1892971eb5c7efccd32568804170f649b77ed9eda72491f2f265c050548129aa",
+  "octets": 15526059,
   "nouveautes": {
     "fr": [
-      "Croquis : un trou qui tombe hors de sa pièce est annoncé en rouge, et le DXF pour le laser est refusé",
-      "Les fenêtres hautes restent entre les barres d'Android; le titre et le X restent visibles quand on défile",
-      "STEP : un message dit ce qui n'est pas dans le fichier",
-      "Mise en plan d'une ligne à plusieurs vues : les vues prennent toute la feuille, les listes suivent",
-      "Équipement : la longueur reprise d'un équipement pareil est annoncée",
-      "« Longueur » reste après la saisie; « Tout voir » grossit mieux un petit dessin"
+      "Croquis : un rabat ne se fait plus couper par sa plaque sur le dessin",
+      "Vues plates : une cote ne s'écrit que là où elle se voit en vraie grandeur; chaque plaque garde son numéro sur toutes les feuilles",
+      "Le plein écran recadre le dessin; la vue se recadre aussi après une pompe ou « Annuler »",
+      "Menu « ··· » : boutons à leur grandeur",
+      "Boucle qui ne ferme pas : plus de cote fausse sur le tube",
+      "Dictée d'un réduit : les diamètres plus petits d'abord"
     ],
     "en": [
-      "Sketch: a hole that falls outside its part is flagged in red, and the laser DXF is refused",
-      "Tall windows stay between the Android bars; the title and the X stay visible while scrolling",
-      "STEP: a message says what is not in the file",
-      "Line drawing with several views: the views take the whole sheet, the lists follow",
-      "Equipment: a length taken from the same kind of equipment is announced",
-      "\"Length\" stays after entry; \"See all\" enlarges a small drawing better"
+      "Sketch: a flange is no longer cut by its plate on the drawing",
+      "Flat views: a dimension is written only where it shows at true length; each plate keeps its number on every sheet",
+      "Full screen reframes the drawing; the view also reframes after a pump or Undo",
+      "\"...\" menu: buttons at their proper size",
+      "Loop that does not close: no more wrong dimension on the tube",
+      "Dictating a reducer: smaller sizes first"
     ]
   }
 }
