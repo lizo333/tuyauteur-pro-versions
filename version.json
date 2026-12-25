@@ -1,17 +1,23 @@
 {
-  "code": 31,
-  "version": "0.5.26",
-  "apk": "TuyauteurPro-essai-0.5.26.apk",
-  "sha256": "fe099136c82dcb745f2e21d963b215da24a3d62a04bc2cdf4a030cae5b1e4b08",
-  "octets": 15522703,
+  "code": 32,
+  "version": "0.5.27",
+  "apk": "TuyauteurPro-essai-0.5.27.apk",
+  "sha256": "90294af8fa6e1658d2c5d4af94d0619490d03d743e54844b001404457cb5c67b",
+  "octets": 15523447,
   "nouveautes": {
     "fr": [
-      "Ligne de tuyauterie : « Agrandir le dessin » cache les boutons et laisse tout l'écran au dessin; « Revenir aux boutons » les ramène",
-      "Croquis : plaques à plat et DXF pour le laser, rabats, plaque roulée, dossier de plans, STEP (0.5.25)"
+      "Ligne de tuyauterie : glisse la barre entre le dessin et les boutons pour régler la hauteur du dessin; elle est retenue",
+      "Le bouton aux quatre coins cache tous les boutons; « Revenir aux boutons » les ramène",
+      "Boutons + et − pour grossir le dessin, dans la ligne et le Croquis",
+      "Croquis : « Tout voir » remplit l'écran d'un cellulaire",
+      "La colonne de boutons à droite du dessin ne se coupe plus"
     ],
     "en": [
-      "Pipe line: \"Enlarge the drawing\" hides the buttons and gives the whole screen to the drawing; \"Back to the buttons\" brings them back",
-      "Sketch: flat plates and laser DXF, flanges, rolled plate, drawing set, STEP (0.5.25)"
+      "Pipe line: drag the bar between the drawing and the buttons to set the drawing height; it is remembered",
+      "The four-corner button hides all the buttons; \"Back to the buttons\" brings them back",
+      "+ and − buttons to zoom, in the line and the Sketch",
+      "Sketch: \"See all\" fills a phone screen",
+      "The button column beside the drawing is no longer cut off"
     ]
   }
 }
