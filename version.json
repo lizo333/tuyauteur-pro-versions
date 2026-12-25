@@ -1,19 +1,25 @@
 {
-  "code": 34,
-  "version": "0.5.29",
-  "apk": "TuyauteurPro-essai-0.5.29.apk",
-  "sha256": "0f3b322cfacd3ef08fe1d7c61ac19f478ac85b2930a760c44122fd8122f4e014",
-  "octets": 15524351,
+  "code": 35,
+  "version": "0.5.30",
+  "apk": "TuyauteurPro-essai-0.5.30.apk",
+  "sha256": "d3378c56f4e5e304d0cb1e60c8945f0dfb02052bc4021e34dd6e786b78eda150",
+  "octets": 15525455,
   "nouveautes": {
     "fr": [
-      "Croquis : sur une pièce en profilé, la longueur tapée devient la vraie longueur, même en croquis libre",
-      "Si une mesure écrite n'est pas appliquée au dessin, la liste de coupe le dit en rouge et offre de l'accorder d'un toucher",
-      "Le DXF pour le laser et le STEP sont refusés tant que le dessin contredit une mesure écrite"
+      "Croquis : un trou qui tombe hors de sa pièce est annoncé en rouge, et le DXF pour le laser est refusé",
+      "Les fenêtres hautes restent entre les barres d'Android; le titre et le X restent visibles quand on défile",
+      "STEP : un message dit ce qui n'est pas dans le fichier",
+      "Mise en plan d'une ligne à plusieurs vues : les vues prennent toute la feuille, les listes suivent",
+      "Équipement : la longueur reprise d'un équipement pareil est annoncée",
+      "« Longueur » reste après la saisie; « Tout voir » grossit mieux un petit dessin"
     ],
     "en": [
-      "Sketch: on a profile, the typed length becomes the real length, even in a free sketch",
-      "If a written measurement is not applied to the drawing, the cut list says so in red and offers to match it in one tap",
-      "Laser DXF and STEP are refused while the drawing contradicts a written measurement"
+      "Sketch: a hole that falls outside its part is flagged in red, and the laser DXF is refused",
+      "Tall windows stay between the Android bars; the title and the X stay visible while scrolling",
+      "STEP: a message says what is not in the file",
+      "Line drawing with several views: the views take the whole sheet, the lists follow",
+      "Equipment: a length taken from the same kind of equipment is announced",
+      "\"Length\" stays after entry; \"See all\" enlarges a small drawing better"
     ]
   }
 }
